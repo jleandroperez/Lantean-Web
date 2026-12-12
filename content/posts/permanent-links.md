@@ -12,7 +12,7 @@ And these two are quite special!
 ## Mac Folkflore
 Stories by the Apple engineering team that built macOS itself.
 
-[<img width="400" src="/images/posts/permanent-links/739759329-602d5cf2-e50e-4e3a-bd22-ced310c51e77.png" />](https://folklore.org)
+[<img width="400" src="/images/posts/permanent-links/739765189-13d14438-47d2-4d63-ad1c-0471cff9e3ec.png" />](https://folklore.org)
 
 ## Making of Catacomb
 Making of Catacomb, story by John Romero himself. Original article [can be found here](https://arstechnica.com/gaming/2026/02/looking-back-at-catacomb-3d-the-game-that-led-to-wolfenstein-3d/)!
