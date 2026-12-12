@@ -17,4 +17,4 @@ Stories by the Apple engineering team that built macOS itself.
 ## Making of Catacomb
 Making of Catacomb, story by John Romero himself. Original article [can be found here](https://arstechnica.com/gaming/2026/02/looking-back-at-catacomb-3d-the-game-that-led-to-wolfenstein-3d/)!
 
-{{< youtube ZcUqwMf01pI >}}
+[<img width="400" src="/images/posts/permanent-links/739764585-37951613-6562-44fb-8a92-59cc6c579ac0.png" />](https://www.youtube.com/watch?v=ZcUqwMf01pI)
